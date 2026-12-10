@@ -1,0 +1,6 @@
+{
+  "name": "IRONLOG BLUE",
+  "description": "เว็บแอปพลิเคชันบันทึกน้ำหนักการยกเวทและติดตามพัฒนาการครบทุกส่วนกล้ามเนื้อ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
